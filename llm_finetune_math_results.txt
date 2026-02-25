@@ -1,0 +1,43 @@
+# train TinyLLama on math dataset
+
+[600/600 12:13, Epoch 46/50]
+Step	Training Loss
+20	1.922200
+40	0.818900
+60	0.713900
+80	0.627600
+100	0.531900
+120	0.463000
+140	0.386700
+160	0.301700
+180	0.254400
+200	0.194000
+220	0.163300
+240	0.127600
+260	0.110200
+280	0.087000
+300	0.078100
+320	0.061900
+340	0.054100
+360	0.048000
+380	0.042900
+400	0.038500
+420	0.036800
+440	0.035400
+460	0.033100
+480	0.032400
+500	0.031700
+520	0.031100
+540	0.029900
+560	0.029800
+580	0.029500
+600	0.029200
+
+TrainOutput(global_step=600, training_loss=0.24481685231129327, metrics={'train_runtime': 734.8849, 'train_samples_per_second': 13.608, 'train_steps_per_second': 0.816, 'total_flos': 1.4685722501971968e+16, 'train_loss': 0.24481685231129327, 'epoch': 46.16})
+
+# tokenizers
+('./tinyllama-lora-tuned-adapter-math/tokenizer_config.json',
+ './tinyllama-lora-tuned-adapter-math/special_tokens_map.json',
+ './tinyllama-lora-tuned-adapter-math/tokenizer.model',
+ './tinyllama-lora-tuned-adapter-math/added_tokens.json',
+ './tinyllama-lora-tuned-adapter-math/tokenizer.json')
